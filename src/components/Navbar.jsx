@@ -1,10 +1,10 @@
 import { useState } from "react";
 
 const navItems = [
-  { label: "Home", href: "home" },
-  { label: "About", href: "about" },
-  { label: "Projects", href: "projects" },
-  { label: "Connect", href: "contact" },
+  { label: "Home", href: "#home" },
+  { label: "About", href: "#about" },
+  { label: "Projects", href: "#projects" },
+  { label: "Connect", href: "#contact" },
 ];
 
 const Navbar = ({ isDark, setIsDark }) => {
